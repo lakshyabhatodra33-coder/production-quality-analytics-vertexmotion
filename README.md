@@ -14,4 +14,4 @@ Excel, PivotTables, Slicers, Power Pivot / DAX
 - Excel workbook: dashboard and analysis
 - Word report: business answers and recommendations
 
-![Dashboard](Screenshot 2026-11-28 220529)
+![Dashboard](Screenshot2026-11-28220529.png)
